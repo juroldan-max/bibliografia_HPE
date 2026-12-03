@@ -1,0 +1,415 @@
+CORRECCIONES SUGERIDAS – Bibliographical References_GIHPTE.docx
+Revisión de nombres de autor y formato APA 7 · generado el 2026-12-02
+==============================================================================
+
+Los números entre corchetes [n] indican la posición de la referencia en la lista (1 = primera
+referencia, en el mismo orden que el .docx y que las filas del CSV).
+
+RESUMEN
+------------------------------------------------------------------------------
+- Referencias en el archivo: 648
+- Autores personales distintos: 691  · con primer nombre verificado: 663  · sin verificar: 28
+- Autores con URL de perfil: 285 (Wikipedia en su mayoría; ORCID cuando no se halló Wikipedia).
+- Fuentes de verificación: metadatos de Crossref (título + autores del registro), Open Library,
+  Wikipedia, catálogos/repositorios encontrados por búsqueda web y, en pocos casos de figuras muy
+  conocidas, conocimiento general (señalado abajo).
+- Criterio aplicado en biblio_references_with_name.docx: "Apellido, Iniciales" → "Apellido, PrimerNombre";
+  se eliminan las iniciales intermedias; los nombres compuestos con guion (J.-P., L.-E.) se escriben
+  completos (Jean-Paul, Lars-Erik); sufijos (Jr., III) se conservan; autores corporativos y referencias
+  cuyo autor no se pudo verificar se dejan intactos. No se cambió nada más (orden, cursivas, sangría, DOIs).
+
+1. AUTORES CUYO PRIMER NOMBRE NO SE PUDO VERIFICAR (se conserva la inicial original)
+------------------------------------------------------------------------------
+- Amegashie, J. A.  [9]: publica como "J. Atsu Amegashie"; no se verificó el primer nombre (J.)
+- Bennett, D. S.  [53]: publica como "D. Scott Bennett"; primer nombre (D.) no verificado
+- Blomberg, S. B.  [72]: publica como "S. Brock Blomberg"; primer nombre (S.) no verificado
+- Castro, M. F.  [118]: no verificado
+- Arabia, J.  [118]: no verificado
+- Celis, A. E.  [118]: no verificado
+- Elliott, V. L.  [137]: publica como "V. L. Elliott"; no verificado
+- Navas, V.  [188]: no verificado
+- Giap, V. N.  [222]: nombre vietnamita: "Võ" es el apellido (Võ Nguyên Giáp); en APA debe ir "Võ, N. G."; no se modifica
+- Granada, C.  [241]: no verificado
+- Rojas, L.  [241]: no verificado
+- Grosch, J.  [245]: la autora es Kerstin Grosch: la inicial "J." es errónea
+- Hutner, S.  [291]: no verificado
+- Muehlmann, R. G.  [310]: catálogos solo dan iniciales
+- Myers, J.  [433]: la autora es Emily Myers: la inicial "J." es errónea
+- Parra, C. E.  [453]: no verificado
+- Altamar Consuegra, I. M.  [461]: no verificado
+- Lahuerta Percipiano, Y.  [461]: no verificado
+- Cepeda Zuleta, L. F.  [461]: no verificado
+- Mera Sotelo, A. V.  [461]: no verificado
+- Vergara Ballén, A.  [462]: no verificado
+- Shapiro, C.  [526]: en el artículo APSR 2018 no hay "Shapiro, C."; los autores son Ch, R., Shapiro, J. N., Steele, A., & Vargas, J. F.
+- Siqueira, D.  [536]: el autor es Kevin Siqueira: la inicial "D." es errónea
+- Smith, M. L. R.  [540]: catálogos solo dan "M. L. R. Smith"; no verificado
+- Subedi, D. B.  [552]: no verificado
+- Tomás-Rangil, M. T.  [569]: la misma autora firma "Teresa"; no se verificó un primer nombre con M.
+- Trujillo, E.  [573]: no verificado
+- Badel, M. E.  [573]: no verificado
+- Condorcet, M.-J.-A.-N. de Caritat [146]: no se modificó; el nombre completo es Marie Jean Antoine Nicolas de Caritat,
+  marqués de Condorcet. En APA 7 se sugiere: Condorcet, M.-J.-A.-N. de C., marqués de. (1785)…
+
+1b. Nombres tomados de conocimiento general (figuras públicas, sin registro bibliográfico que lo confirme):
+   - Bickerdike, C. F. → Charles  (economista británico C. F. Bickerdike)
+   - Block, M. K. → Michael  (Michael K. Block, U. Arizona)
+   - Couttenier, M. → Mathieu  (Mathieu Couttenier, ENS Lyon)
+   - Gaitán, F. → Fernando  (Fernando Gaitán Daza)
+   - Echeverry, J. C. → Juan  (Juan Carlos Echeverry)
+   - Salazar, N. → Natalia  (Natalia Salazar)
+   - Gatti, A. → Armand  (Armand Gatti, nombre de pluma)
+   - Giraldo, J. → Jorge  (Jorge Giraldo Ramírez, EAFIT)
+   - Gomes Porto, J. → João  (João Gomes Porto)
+   - Guevara, E. → Ernesto  (Ernesto "Che" Guevara)
+   - Kuhn, T. S. → Thomas  (Thomas S. Kuhn)
+   - Mao, Z. → Zedong  (Mao Zedong)
+   - Martínez Ortiz, A. → Astrid  (Astrid Martínez Ortiz)
+   - Mills, C. W. → Charles  (Charles Wright Mills)
+   - Pinto Borrego, M. E. → María  (María Eugenia Pinto Borrego, DNP)
+   - Sánchez, F. → Fabio  (Fabio Sánchez Torres, CEDE)
+   - Singer, J. D. → Joel  (J. David Singer = Joel David Singer)
+   - Thompson, E. P. → Edward  (Edward Palmer Thompson)
+   - Zuleta González, H. → Hernando  (Hernando Zuleta, Uniandes)
+   Revise estos casos si desea máxima certeza.
+
+2. ERRORES DE AUTORÍA / DATOS DETECTADOS AL VERIFICAR
+------------------------------------------------------------------------------
+- [245] Grosch, J.: la primera autora es Kerstin Grosch (U. Göttingen) → "Grosch, K.". Además, el título publicado es "The hidden cost of violent conflict: Sorting into local labor markets in Colombia"; verifique el título citado.
+- [433] Myers, J.: la autora es Emily Myers → "Myers, E.". El artículo salió en línea en 2024 y en Journal of Conflict Resolution, 69(5), 925–952 (2025). https://doi.org/10.1177/00220027241269952
+- [536] Siqueira, D.: el autor es Kevin Siqueira → "Siqueira, K.", y la revista es Defence and Peace Economics, 14(6), 389–400, no Journal of Conflict Resolution. https://doi.org/10.1080/1024269032000085161
+- [526] Autoría incorrecta: el artículo es de Ch, R., Shapiro, J. N., Steele, A., & Vargas, J. F. (2018). American Political Science Review, 112(4), 996–1015. https://doi.org/10.1017/S0003055418000333. "Shapiro, C." no existe en ese artículo.
+- [386] Mach et al. (2019, Nature): el orden real de autores pone a Kraan, C. M. en segundo lugar (Mach, Kraan, Adger, Buhaug, …). Faltan número (7764) y DOI (https://doi.org/10.1038/s41586-019-1300-6). APA 7 permite listar hasta 20 autores, pero use las iniciales completas (Mach, K. J., Kraan, C. M., Adger, W. N., …).
+- [222] Giap, V. N.: en nombres vietnamitas el apellido va primero; el autor es Võ Nguyên Giáp → "Võ, N. G." (o "Giáp, V. N." si sigue la forma del catálogo). No se modificó.
+- [36] "Bastian, Herre." invierte nombre y apellido: el autor es Bastian Herre → "Herre, B. (2023)". La referencia no sigue APA 7 (comillas en el título, "Published online at", "Retrieved from:" y [Online Resource]). Sugerido: Herre, B. (2023). How major sources collect data on conflicts and conflict deaths, and when to use which one. Our World in Data. https://…
+- [37] Formato no APA: nombres completos y "and". Sugerido: Herre, B., Rodés-Guirao, L., & Roser, M. (2024). War and peace. Our World in Data. https://ourworldindata.org/war-and-peace
+- [28] "Baden, John." no sigue APA 7. Sugerido: Baden, J. (2013). Public choice in the Big Sky. En D. R. Lee (Ed.), Public choice, past and present: The legacy of James M. Buchanan and Gordon Tullock (pp. 169–185). Springer.
+- [569] La misma autora aparece como "Tomás-Rangil, M. T." y "Tomás-Rangil, T." (refs. siguientes); unifique la forma (publica como Teresa Tomás Rangil).
+- [261] Inconsistencia: "Gutiérrez-Sanín" (con guion) frente a "Gutiérrez Sanín" en las demás referencias del mismo autor. Además, las refs. 2012 y 2014 de Gutiérrez Sanín & Wood tienen títulos casi idénticos: verifique si la de 2012 es una versión previa o un duplicado.
+- [131] Coates, J. (1992): el título en catálogos es "Suppressing insurgency: An analysis of the Malayan Emergency, 1948–1954".
+- [241] Granada & Rojas (1995): las fuentes lo citan en Archivos de Macroeconomía (DNP), no en Planeación y Desarrollo. Verifique.
+- [453] Parra (1998): otras fuentes lo citan en Archivos de Macroeconomía, (84), DNP. Verifique la serie.
+- [552] Subedi (2018): no se halló un libro titulado "Becoming Maoist"; el libro de Palgrave de 2018 de D. B. Subedi es "Combatants to civilians". Verifique el título del libro.
+- [212] Crossref registra la introducción de The unsocial social science? con Backhouse como primer autor (Backhouse & Fontaine). Verifique el orden.
+- [482] Crossref registra el artículo como Nasi, C., & Rettberg, A. (2005). Verifique el orden de autores.
+- [122] Falta "&" antes del último autor: "Cederman, L.-E., & Vogt, M."
+
+3. FORMATO APA 7
+------------------------------------------------------------------------------
+3.1 Conector entre autores: APA 7 en inglés usa "&"; estas referencias usan "y" (mezcla con el resto de la lista):
+    [2], [29], [78], [154], [155], [170], [207], [226], [236], [376], [426], [514]
+3.2 Capítulos de libro: se mezcla "En" (49 refs.) e "In" (13 refs.). Use una sola forma según el idioma del documento.
+    Igual con "(Original work published…)" / "(Obra original publicada…)" / "(Trabajo original publicado…)" y "Trans." / "Trad.".
+3.3 Hay un "3" suelto al final de varias referencias (hipervínculo resaltado en amarillo a un documento de OneDrive;
+    parece una marca de trabajo). Elimínelo antes de publicar: [1], [3], [5], [7], [31], [40], [47], [245], [248], [251], [253]
+3.4 DOI incompleto: aparece solo el texto "doi.org" sin el identificador. Escriba la URL completa https://doi.org/10.xxxx:
+    [78], [79], [83], [99], [129], [154], [163], [233], [244], [366], [369], [372], [410], [426], [427], [436], [484], [488], [494], [548]
+3.5 Orden alfabético (APA ordena letra por letra por el primer apellido; "nada precede a algo"):
+    - [6] Alesina, A., & Perotti, R. (19… debería ir antes de Allio, R. (2020). War in …
+    - [12] Álvarez, S., & Rettberg, A. (2… debería ir antes de Angrist, J. D., & Pischke…
+    - [38] Barrett, D. M. (1993). Uncerta… debería ir antes de Bastian Herre, Lucas Rodé…
+    - [108] Camacho, A., & Rodríguez, C. (… debería ir antes de Cannan, E. (1915). The po…
+    - [120] Cederman, L.-E., & Girardin, L… debería ir antes de Cherrier, B., & Fleury, J…
+    - [129] Clarke, E. H. (1971). Multipar… debería ir antes de Comisión para el Esclarec…
+    - [131] Coates, J. (1992). Suppressing… debería ir antes de Comisión para el Esclarec…
+    - [148] Comisión de Estudios sobre la … debería ir antes de Congleton, R. D. (2013). …
+    - [165] Davies, J. C. (1962). Toward a… debería ir antes de Davis, D. R., & Weinstein…
+    - [167] De Almeida, R. G. (2020). Drea… debería ir antes de De Paula, L. G. N. (2022)…
+    - [169] Deacon, R. T. (2011). The poli… debería ir antes de De Zubiría, M. (1996). Te…
+    - [238] Gomes Porto, J. (2002). Contem… debería ir antes de González, F. E., Bolívar,…
+    - [366] Leeson, P. T. (2010). Rational… debería ir antes de Lerner, D. (1958). The pa…
+    - [396] Martínez Ortiz, A. (Ed.). (200… debería ir antes de Martin-Shields, C. P., & …
+    - [428] Mueller, D. C. (1976). Public … debería ir antes de Muller, E. N., & Weede, E…
+    - [443] Ortiz Sarmiento, C. M. (1994).… debería ir antes de Otero Prada, D. (2016). G…
+    - [500] Rosenau, W., Espach, R., Ortiz… debería ir antes de Ross, M. L. (2012). The o…
+    - [535] Signorino, R. (2016). How to p… debería ir antes de Singer, J. D., & Small, M…
+    - [593] UCDP. (2026). Uppsala Conflict… debería ir antes de U.S. Department of the Ar…
+    - [595] UNESCO. (2011). Informe de seg… debería ir antes de Unfried, K., Ibáñez Díaz,…
+    - [598] Uribe Alarcón, M. V. (2004). A… debería ir antes de Uribe de Hincapié, M. T.,…
+    - [610] Vanderschraaf, P. (2008). Game… debería ir antes de van Leeuwen, M., & van de…
+    - Tullock: aparecen "1971" y "1971a" (deben ser 1971a y 1971b) y el orden cronológico falla (2004 y 2005 antes de 1974/1979).
+    - Luxemburg: 1925 aparece antes de 1913. Johnson, H. J. (1979) debería ir antes de Johnson, K./L. B./M.
+    - Mismo primer autor: las obras de autor único van antes que las coautoradas, y éstas por el segundo apellido
+      (p. ej., Collier, P., & Hoeffler, A. antes de Collier, P., Elliott, V. L., …; Tideman, N. (2013) antes de Tideman & Tullock).
+3.6 Rangos de páginas/años con guion "-" en vez de raya corta "–": [27], [541]
+3.7 Espacios: falta espacio en "(2020).¿Un…" y "(2025).¿Qué…" [257] [258]; en "Lecturas de Economía,(47)" y "Políticas,(6–7)" [49] [50].
+3.8 Títulos en "Title Case" (APA 7 usa mayúscula solo en la primera palabra, tras dos puntos y en nombres propios):
+    [69] Blaufarb (The Counterinsurgency Era…), [215] Fukuyama (The End of History…), [353] Kuklick (Blind Oracles), [28] Baden.
+3.9 Lugar de edición: APA 7 no incluye la ciudad. Quitar "New York:" [69], "Princeton, N.J.:" [353]. En [364] Lenin, "Petrograd" es una ciudad, no una editorial.
+3.10 Datos incompletos de revistas (falta volumen, número o páginas): [7], [85], [86], [394], [400], [406].
+     Amadae (1999) → Annual Review of Political Science, 2, 269–295. https://doi.org/10.1146/annurev.polisci.2.1.269 (verifique).
+3.11 Errata: "Lynne Rieer" → "Lynne Rienner" [478].
+3.12 Autores corporativos / recursos en línea con formato no APA: [127], [179], [180], [444], [448], [468], [593].
+     APA 7 no usa "Published online at", "Retrieved from:" (salvo con fecha de consulta), "[Online Resource]" ni ISBN; falta editorial en DNP/PAICMA y título en OurWorldinData.
+3.13 "(Dir.)" [184] no es un rol APA; use "(Ed.)". "(Comp.)"/"(Comps.)" se aceptan en APA en español.
+3.14 Hobbes [283]: título en español (Leviatán) con edición de Oxford University Press y editor J. C. A. Gaskin; verifique la edición usada.
+3.15 Mao (1938) [390]: Foreign Languages Press es una edición posterior; cite el año de la edición consultada y añada "(Obra original publicada en 1938)".
+3.16 Referencias del mismo trabajo en dos años: Mach et al. 2019 y 2020 son artículos distintos (correcto), pero revise duplicados potenciales:
+     Gutiérrez Sanín & Wood 2012/2014 [260][261]; Collier & Hoeffler 2000 (WB) y 2004 (OEP) tienen el mismo título (correcto si se citan ambas versiones).
+
+4. DOI QUE FALTAN (candidatos encontrados en Crossref con título y autores coincidentes — VERIFICAR antes de añadir)
+------------------------------------------------------------------------------
+   Nota: algunos pueden corresponder a otra versión del trabajo (p. ej., documento de trabajo vs. artículo).
+- [1] Acemoglu, D., & Robinson, J. A. (2001). A theory of political transiti… → https://doi.org/10.1257/aer.91.4.938
+- [3] Acosta, B. (2019). Reconceptualizing resistance organizations and outc… → https://doi.org/10.1177/0022343319835888
+- [5] Allio, R. (2020). War in economic theories over time. Palgrave Macmill… → https://doi.org/10.1007/978-3-030-39617-6
+- [6] Alesina, A., & Perotti, R. (1996). Income distribution, political inst… → https://doi.org/10.1016/0014-2921(95)00030-5
+- [9] Amegashie, J. A., & Kutsoati, E. (2005). Nonintervention in intra-stat… → https://doi.org/10.2139/ssrn.667422
+- [12] Álvarez, S., & Rettberg, A. (2008). Cuantificando los efectos económic… → https://doi.org/10.7440/colombiaint67.2008.01
+- [13] Alvis-Zakzuk, N. J., Díaz-Jiménez, D., Castillo-Rodríguez, L., Varela-… → https://doi.org/10.32997/2463-0470-vol.26-num.3-2018-2240
+- [14] Anders, T. (2020). Territorial control in civil wars: Theory and measu… → https://doi.org/10.1177/0022343320959687
+- [15] Apolte, T. (2016). Gordon Tullock’s theory of revolution and dictators… → https://doi.org/10.1007/s10602-016-9212-z
+- [17] Arias, M. A., Ibáñez, A. M., & Zambrano, A. (2019). Agricultural produ… → https://doi.org/10.1016/j.worlddev.2017.11.011
+- [20] Arjona, A. (2015). Civilian resistance to rebel governance. En A. Arjo… → https://doi.org/10.1017/cbo9781316182468.009
+- [33] Banerjee, A., Deaton, A., Lustig, N., Rogoff, K., & Hsu, E. (2006). An… → https://doi.org/10.1596/17896
+- [34] Basedau, M., Deitch, M., & Zellman, A. (2022). Rebels with a cause: Do… → https://doi.org/10.1177/00220027221108222
+- [40] Barro, R. J. (1991). Economic growth in a cross section of countries. … → https://doi.org/10.2307/2937943
+- [41] Bauer, M., Blattman, C., Chytilová, J., Henrich, J., Miguel, E., & Mit… → https://doi.org/10.1257/jep.30.3.249
+- [43] Becchetti, L., Conzo, P., & Romeo, A. (2014). Violence, trust, and tru… → https://doi.org/10.1093/oep/gpt008
+- [49] Bejarano, J. A. (1997a). Inseguridad, violencia y actividad económica.… → https://doi.org/10.17533/udea.le.n47a4934
+- [53] Bennett, D. S., & Stam, A. C., III. (1996). The duration of interstate… → https://doi.org/10.2307/2082882
+- [58] Berman, E., Shapiro, J. N., & Felter, J. H. (2011). Can hearts and min… → https://doi.org/10.1086/661983
+- [60] Besley, T., & Persson, T. (2010). State capacity, conflict, and develo… → https://doi.org/10.3386/w15088
+- [61] Besley, T., & Persson, T. (2011). The logic of political violence. Qua… → https://doi.org/10.1093/qje/qjr025
+- [62] Bickerdike, C. F. (1915). On paying for war by loans. The Economic Jou… → https://doi.org/10.2307/2221907
+- [64] Bird, L. (2023). Motivations of diaspora support in homeland civil con… → https://doi.org/10.1177/00223433211064795
+- [67] Blattman, C., & Annan, J. (2016). Can employment reduce lawlessness an… → https://doi.org/10.1017/s0003055415000520
+- [68] Blattman, C., & Miguel, E. (2010). Civil war. Journal of Economic Lite… → https://doi.org/10.1257/jel.48.1.3
+- [72] Blomberg, S. B. (1996). Growth, political instability and the defense … → https://doi.org/10.2307/2555001
+- [74] Boettke, P. J., & Marciano, A. (2015). The past, present and future of… → https://doi.org/10.1007/s11127-014-0162-6
+- [78] Boswell, T., y Dixon, W. J. (1993). Marx's theory of rebellion: A cros… → https://doi.org/10.2307/2096281
+- [79] Boulding, K. E. (1956). General systems theory—The skeleton of science… → https://doi.org/10.1287/mnsc.2.3.197
+- [81] Bourdieu, P. (1975). La spécificité du champ scientifique et les condi… → https://doi.org/10.7202/001089ar
+- [83] Brady, G. L. (2000). Gordon Tullock: His development as an unconventio… → https://doi.org/10.1007/978-1-4615-4563-7_10
+- [84] Brakman, S., Garretsen, H., & Schramm, M. (2004). The strategic bombin… → https://doi.org/10.1093/jeg/4.2.201
+- [86] Brauer, J. (2017). Of the expense of defense: What has changed since A… → https://doi.org/10.1515/peps-2017-0012
+- [88] Braybrooke, D. (1979). Self-interest in times of revolution and repres… → https://doi.org/10.1007/978-94-009-9894-0_6
+- [89] Breslawski, J., & Tucker, C. (2022). Ideological motives and taxation … → https://doi.org/10.1177/07388942211033229
+- [94] Brunnschweiler, C. N., & Bulte, E. H. (2009). Natural resources and vi… → https://doi.org/10.1093/oep/gpp024
+- [99] Buchanan, J. M., & Yoon, Y. J. (2000). Symmetric tragedies: Commons an… → https://doi.org/10.1086/467445
+- [101] Bueno de Mesquita, E. (2013). Rebel tactics. Journal of Political Econ… → https://doi.org/10.1086/670137
+- [102] Buhaug, H. (2016). Climate change and conflict: Taking stock. Peace Ec… → https://doi.org/10.1515/peps-2016-0034
+- [103] Buhaug, H., & von Uexkull, N. (2021). Vicious circles: Violence, vulne… → https://doi.org/10.1146/annurev-environ-012220-014708
+- [108] Camacho, A., & Rodríguez, C. (2013). Firm exit and armed conflict in C… → https://doi.org/10.1177/0022002712464848
+- [111] Cárdenas, J. C., & Carpenter, J. (2013). Risk attitudes and economic w… → https://doi.org/10.1016/j.jdeveco.2013.01.008
+- [113] Cárdenas, J. C., Janssen, M. A., & Bousquet, F. (2008). Dynamics of ru… → https://doi.org/10.4337/9781781009079.00020
+- [115] Carey, P., Bell, C., Ritter, E. H., & Wolford, S. (2022). Oil discover… → https://doi.org/10.1177/00223433211047365
+- [117] Caruso, R., & Echevarria-Coco, J. (2023). International prices and con… → https://doi.org/10.1177/00223433221116657
+- [120] Cederman, L.-E., & Girardin, L. (2007). Beyond fractionalization: Mapp… → https://doi.org/10.1017/s0003055407070086
+- [121] Cederman, L.-E., Gleditsch, K. S., & Buhaug, H. (2013). Inequality, gr… → https://doi.org/10.1017/cbo9781139084161
+- [122] Cederman, L.-E., Vogt, M. (2017). Dynamics and logics of civil war. Jo… → https://doi.org/10.1177/0022002717721385
+- [123] Cederman, L.-E., Wimmer, A., & Min, B. (2010). Why do ethnic groups re… → https://doi.org/10.1017/s0043887109990219
+- [125] Clark, J. R., & Lee, D. R. (2013). The impact of The Calculus of Conse… → https://doi.org/10.1007/978-1-4614-5909-5_1
+- [129] Clarke, E. H. (1971). Multipart pricing of public goods. Public Choice… → https://doi.org/10.1007/bf01726210
+- [132] Collier, P. (1999). On the economic consequences of civil war. Oxford … → https://doi.org/10.1093/oep/51.1.168
+- [133] Collier, P. (2000). Doing well out of war: An economic perspective. En… → https://doi.org/10.1515/9781685850012-006
+- [136] Collier, P. (2015). Development economics in retrospect and prospect. … → https://doi.org/10.1093/oxrep/grv013
+- [139] Collier, P., & Hoeffler, A. (2000). Greed and grievance in civil war (… → https://doi.org/10.1596/1813-9450-2355
+- [141] Collier, P., Hoeffler, A., & Rohner, D. (2009). Beyond greed and griev… → https://doi.org/10.1093/oep/gpn029
+- [142] Collier, P., Hoeffler, A., & Söderbom, M. (2001). On the duration of c… → https://doi.org/10.1177/0022343304043769
+- [143] Collier, P., Hoeffler, A., & Söderbom, M. (2008). Post-conflict risks.… → https://doi.org/10.1177/0022343308091356
+- [149] Cot, A. L., & Ferey, S. (2016). La construction de « faits » économiqu… → https://doi.org/10.7202/1039871ar
+- [151] Coulomb, F. (2004). Economic theories of peace and war. Routledge.… → https://doi.org/10.4324/9780203495964
+- [153] Coulomb, F., Hartley, K., & Intriligator, M. (2008). Pacifism in econo… → https://doi.org/10.1080/10242690802354378
+- [155] Courtois, P., Nessah, R., y Tazdaït, T. (2024). Revolutions and ration… → https://doi.org/10.1007/s11127-024-01153-5
+- [158] Cramer, C. (2002). Homo economicus goes to war: Methodological individ… → https://doi.org/10.1016/s0305-750x(02)00120-1
+- [160] Cramer, C., & Goodhand, J. (2011). Hard science or waffly crap? Eviden… → https://doi.org/10.2307/j.ctt183gzdj.15
+- [162] Cunningham, K. G., Gleditsch, K. S., & Salehyan, I. (2013). Non-state … → https://doi.org/10.1177/0738894213499673
+- [163] Daly, S. Z. (2016). Organized violence after civil war: The geography … → https://doi.org/10.1017/cbo9781316412350
+- [164] Davis, D. R., & Weinstein, D. E. (2002). Bones, bombs, and break point… → https://doi.org/10.1257/000282802762024502
+- [169] Deacon, R. T. (2011). The political economy of the natural resource cu… → https://doi.org/10.1561/0700000042
+- [171] Deaton, A. (1997). The analysis of household surveys: A microeconometr… → https://doi.org/10.1596/0-8018-5254-4
+- [172] Deaton, A. (2010). Instruments, randomization, and learning about deve… → https://doi.org/10.1257/jel.48.2.424
+- [176] Denly, M., Findley, M. G., Hall, J. B., Stravers, A., & Walsh, J. I. (… → https://doi.org/10.1177/00220027211043157
+- [177] Desai, S., Acs, Z. J., & Weitzel, U. (2013). A model of destructive en… → https://doi.org/10.1177/0022002712464853
+- [185] Durden, G. C., Ellis, L. V., & Millsaps, S. W. (1991). Gordon Tullock:… → https://doi.org/10.1007/bf00155735
+- [186] Easterly, W., & Levine, R. (1997). Africa’s growth tragedy: Policies a… → https://doi.org/10.1162/003355300555466
+- [187] Echandía Castilla, C. (2000). El conflicto armado colombiano en los añ… → https://doi.org/10.7440/colombiaint49-50.2000.06
+- [189] Eckel, C. C., & Grossman, P. J. (2008). Forecasting risk attitudes: An… → https://doi.org/10.1016/j.jebo.2008.04.006
+- [191] Ehrlich, I. (1973). Participation in illegitimate activities: A theore… → https://doi.org/10.1086/260058
+- [192] Ehrlich, I. (1975). The deterrent effect of capital punishment: A ques… → https://doi.org/10.3386/w0018
+- [195] Erickson, P., Klein, J. L., Daston, L., Lemov, R., Sturm, T., & Gordin… → https://doi.org/10.7208/chicago/9780226046778.001.0001
+- [197] Fatas, E., & Restrepo-Plaza, L. (2022). When losses can be a gain: A l… → https://doi.org/10.1016/j.joep.2021.102463
+- [199] Fearon, J. D. (1995). Rationalist explanations for war. International … → https://doi.org/10.1017/s0020818300033324
+- [200] Fearon, J. D. (1998). Commitment problems and the spread of ethnic con… → https://doi.org/10.2307/j.ctv15r57mh.11
+- [201] Fearon, J. D. (2004). Why do some civil wars last so much longer than … → https://doi.org/10.1177/0022343304043770
+- [202] Fearon, J. D. (2017). Civil war and the current international system. … → https://doi.org/10.1162/daed_a_00456
+- [204] Federle, J., Meier, A., Müller, G. J., Mutschler, W., & Schularick, M.… → https://doi.org/10.1257/aer.20241355
+- [206] Fernández, M., Ibáñez, A. M., & Peña, X. (2011). Adjusting the labour … → https://doi.org/10.1596/1813-9450-5684
+- [207] Finkel, S. E., Muller, E. N., y Opp, K.-D. (1989). Personal influence,… → https://doi.org/10.2307/1962065
+- [208] Fischer, D. (2007). Peace as a self-regulating process. In C. Webel & … → https://doi.org/10.4324/9780203089163.ch13
+- [210] Fleury, J.-B., & Marciano, A. (2018). The making of a constitutionalis… → https://doi.org/10.1215/00182702-7023458
+- [219] Garfinkel, M. R., & Skaperdas, S. (2000). Conflict without mispercepti… → https://doi.org/10.1177/0022002700044006005
+- [220] Garfinkel, M. R., & Skaperdas, S. (2007). Economics of conflict: An ov… → https://doi.org/10.2139/ssrn.895307
+- [224] Gilligan, M. J., Pasquale, B. J., & Samii, C. (2014). Civil war and so… → https://doi.org/10.1111/ajps.12067
+- [226] Ginkel, J., y Smith, A. (1999). So you say you want a revolution: A ga… → https://doi.org/10.1177/0022002799043003002
+- [229] Gleditsch, N. P., Wallensteen, P., Eriksson, M., Sollenberg, M., & Str… → https://doi.org/10.1177/0022343302039005007
+- [233] Goldstone, J. A. (1994). Is revolution individually rational? Groups a… → https://doi.org/10.1177/1043463194006001008
+- [244] Grofman, B. (2004). Downs and two-party convergence. Annual Review of … → https://doi.org/10.1146/annurev.polisci.7.012003.104711
+- [249] Grossman, H. I. (2002). “Make us a king”: Anarchy, predation, and the … → https://doi.org/10.1016/s0176-2680(01)00067-2
+- [250] Guala, F. (2005). The methodology of experimental economics. Cambridge… → https://doi.org/10.1017/cbo9780511614651
+- [273] Hirschman, A. O. (1974). “Exit, voice, and loyalty”: Further reflectio… → https://doi.org/10.1177/053901847401300101
+- [275] Hirshleifer, J. (1987). Conflict and settlement. In J. Eatwell, M. Mil… → https://doi.org/10.1057/978-1-349-95121-5_203-1
+- [276] Hirshleifer, J. (1988). The analytics of continuing conflict. Synthese… → https://doi.org/10.1007/bf00869589
+- [277] Hirshleifer, J. (1989). Conflict and rent-seeking success functions: R… → https://doi.org/10.1007/bf00153394
+- [279] Hirshleifer, J. (1991b). The paradox of power. Economics & Politics, 3… → https://doi.org/10.1111/j.1468-0343.1991.tb00046.x
+- [282] Hitch, C. J., & McKean, R. N. (1960). The economics of defense in the … → https://doi.org/10.4159/harvard.9780674865884
+- [285] Hoeffler, A. (2011). “Greed” versus “grievance”: A useful conceptual d… → https://doi.org/10.1111/j.1399-6576.2011.01111.x
+- [288] Humphreys, M. (2005). Natural resources, conflict, and conflict resolu… → https://doi.org/10.1177/0022002705277545
+- [296] Ireland, T. R. (1967). The rationale of revolt. Public Choice, 3(1), 4… → https://doi.org/10.1007/bf01719136
+- [299] Ives, B., & Breslawski, J. (2022). Greed, grievance, or graduates? Why… → https://doi.org/10.1177/00223433211014269
+- [301] Johnson, C. A. (1966). Revolutionary change. Little, Brown and Company… → https://doi.org/10.1515/9781503620834
+- [304] Johnson, M. (2011). Wicksell and the Scandinavian and public choice tr… → https://doi.org/10.1108/03068291111139221
+- [305] Johnson, M. (2016). Wicksell, Pareto and public choice. Trabajo presen… → https://doi.org/10.2139/ssrn.2704001
+- [307] Johnson, M. (2023). On classical liberalism and democratic optimism: J… → https://doi.org/10.1332/251569121x16730281636465
+- [308] Johnson, M., & Grandjean, J. (2025). Buchanan, public debt, and the na… → https://doi.org/10.1332/25156918y2024d000000013
+- [309] Johnson, M., Marciano, A., & Mosca, M. (2021). Are there alternative t… → https://doi.org/10.4000/oeconomia.10740
+- [313] Jullien, D., & Truc, A. (2024). Towards a history of behavioural and e… → https://doi.org/10.1080/09672567.2024.2415000
+- [314] Justino, P. (2009). Poverty and violent conflict: A micro-level perspe… → https://doi.org/10.1177/0022343309102655
+- [315] Justino, P. (2012). War and poverty. En M. R. Garfinkel & S. Skaperdas… → https://doi.org/10.1093/oxfordhb/9780195392777.013.0027
+- [316] Justino, P. (2018). The need to be governed: Governance and violence i… → https://doi.org/10.15355/epsj.13.1.5
+- [317] Justino, P. (2019). Governance interventions in conflict-affected coun… → https://doi.org/10.1080/00220388.2018.1487053
+- [318] Justino, P., & Verwimp, P. (2013). Poverty dynamics, violent conflict,… → https://doi.org/10.2139/ssrn.1116610
+- [321] Kalyvas, S. N. (1999). Wanton and senseless? The logic of violence in … → https://doi.org/10.1177/104346399011003001
+- [325] Kalyvas, S. N. (2003). The ontology of political violence: Action and … → https://doi.org/10.1017/s1537592703000355
+- [328] Kalyvas, S. N. (2007). Civil wars. En C. Boix & S. C. Stokes (Eds.), T… → https://doi.org/10.1093/oxfordhb/9780199566020.003.0018
+- [329] Kalyvas, S. N. (2008). Promises and pitfalls of an emerging research p… → https://doi.org/10.1017/cbo9780511755903.017
+- [332] Kalyvas, S. N., & Kocher, M. A. (2007). How “free” is free riding in c… → https://doi.org/10.1353/wp.2007.0023
+- [333] Kalyvas, S. N., & Kocher, M. A. (2009). The dynamics of violence in Vi… → https://doi.org/10.1177/0022343309102656
+- [334] Kalyvas, S. N., Shapiro, I., & Masoud, T. (2008). Introduction: Integr… → https://doi.org/10.1017/cbo9780511755903.002
+- [336] Karpinski, A., & Steinman, R. B. (2006). The Single Category Implicit … → https://doi.org/10.1037/0022-3514.91.1.16
+- [337] Keen, D. (2012a). Greed and grievance in civil war. International Affa… → https://doi.org/10.1111/j.1468-2346.2012.01100.x
+- [339] Keynes, J. M. (1919). The economic consequences of the peace. Harcourt… → https://doi.org/10.4324/9781351304641
+- [341] Kim, S. J. (2021). Environmental shocks, civil conflict and aid effect… → https://doi.org/10.1177/07388942211015240
+- [345] Klein, J. T. (2017). Typologies of interdisciplinarity: The boundary w… → https://doi.org/10.1093/oxfordhb/9780198733522.013.3
+- [347] Konrad, K. A., & Skaperdas, S. (1998). Extortion. Economica, 65(260), … → https://doi.org/10.1111/1468-0335.00141
+- [348] Korf, B. (2005). Rethinking the greed–grievance nexus: Property rights… → https://doi.org/10.1177/0022343305050691
+- [351] Krueger, A. O. (1974). The political economy of the rent-seeking socie… → https://doi.org/10.1007/978-3-540-79247-5_8
+- [354] Kuran, T. (1989). Sparks and prairie fires: A theory of unanticipated … → https://doi.org/10.1007/bf00116762
+- [355] Kuran, T. (1991). Now out of never: The element of surprise in the Eas… → https://doi.org/10.2307/2010422
+- [356] Kuran, T. (1995). The inevitability of future revolutionary surprises.… → https://doi.org/10.1086/230671
+- [358] Lakatos, I. (1983). La metodología de los programas de investigación c… → https://doi.org/10.5771/9789564077673-1
+- [362] Le Billon, P. (2001). The political ecology of war: Natural resources … → https://doi.org/10.1016/s0962-6298(01)00015-4
+- [366] Leeson, P. T. (2010). Rational choice, Round Robin, and rebellion: An … → https://doi.org/10.1016/j.jebo.2009.12.003
+- [367] Levy, D. M., & Peart, S. J. (2020). Towards an economics of natural eq… → https://doi.org/10.1017/9781108571661
+- [368] Lichbach, M. I. (1992). Nobody cites nobody else: Mathematical models … → https://doi.org/10.1080/10430719208404742
+- [369] Lichbach, M. I. (1994). Rethinking rationality and rebellion: Theories… → https://doi.org/10.1177/1043463194006001003
+- [370] Lichbach, M. I. (1995). The rebel’s dilemma. University of Michigan Pr… → https://doi.org/10.3998/mpub.13970
+- [372] Lipset, S. M. (1959). Some social requisites of democracy: Economic de… → https://doi.org/10.2307/1951731
+- [373] Loaiza Quintero, O. L., Munetón Santa, G., & Vanegas López, J. G. (201… → https://doi.org/10.13043/dys.80.1
+- [381] Luxemburg, R. (1913). The accumulation of capital. Paul Cassirer.… → https://doi.org/10.4324/9780203361863
+- [384] Maas, H., Mata, T., & Davis, J. B. (2011). Introduction: The history o… → https://doi.org/10.1080/09672567.2011.632891
+- [385] Maas, H., & Svorenčík, A. (Eds.). (2016). Witness seminar on the emerg… → https://doi.org/10.1007/978-3-319-20952-4_1
+- [387] Mach, K., Adger, W., Buhaug, H., Burke, M., Fearon, J., Field, C., Hen… → https://doi.org/10.1029/2020ef001532
+- [388] Mahoney, J., & Rueschemeyer, D. (Eds.). (2003). Comparative historical… → https://doi.org/10.1017/cbo9780511803963.002
+- [391] Marciano, A. (2013). Why market failures are not a problem: James Buch… → https://doi.org/10.1215/00182702-2082694
+- [392] Marciano, A. (2020a). How Wicksell became important for Buchanan: A hi… → https://doi.org/10.1332/251569119x15709869180845
+- [393] Marciano, A. (2020b). How Buchanan’s concern for the South shaped his … → https://doi.org/10.1007/s11127-020-00800-x
+- [394] Marciano, A. (2025). Buchanan and the writing of Public Principles of … → https://doi.org/10.1332/25156918y2024d000000017
+- [395] Martin-Shields, C. P., & Stojetz, W. (2019). Food security and conflic… → https://doi.org/10.1016/j.worlddev.2018.07.011
+- [397] McAdam, D. (1982). Political process and the development of Black insu… → https://doi.org/10.7208/chicago/9780226555553.001.0001
+- [398] McAdam, D., Tarrow, S., & Tilly, C. (2001). Dynamics of contention. Ca… → https://doi.org/10.1017/cbo9780511805431
+- [399] McCann, L. (2016). ‘Management is the gate’ – but to where? Rethinking… → https://doi.org/10.1080/17449359.2015.1098547
+- [404] McLauchlin, T. (2023). State breakdown and army-splinter rebellions. J… → https://doi.org/10.1177/00220027221112030
+- [405] McLean, I. (2015). The strange history of social choice, and the contr… → https://doi.org/10.1007/s11127-014-0161-7
+- [407] Medema, S. G. (2000). “Related disciplines”: The professionalization o… → https://doi.org/10.1215/00182702-32-suppl_1-289
+- [409] Medema, S. G. (2013). Creating a paradox: Self-interest, civic duty, a… → https://doi.org/10.4000/oeconomia.605
+- [410] Medina, L. F. (2013). Beyond the turnout paradox: The political econom… → https://doi.org/10.1007/978-3-319-73948-9
+- [411] Mehltretter, A. (2022). Arming for conflict, arming for peace? How sma… → https://doi.org/10.1177/07388942211045940
+- [413] Miguel, E., & Roland, G. (2011). The long-run impact of bombing Vietna… → https://doi.org/10.1016/j.jdeveco.2010.07.004
+- [414] Miguel, E., Satyanath, S., & Sergenti, E. (2004). Economic shocks and … → https://doi.org/10.1086/421174
+- [418] Mishali-Ram, M., & Fox, J. (2022). Is governmental and societal discri… → https://doi.org/10.1177/0022343320982652
+- [419] Mitchell, W. C. (1988). Virginia, Rochester, and Bloomington: Twenty-f… → https://doi.org/10.1007/bf00115751
+- [420] Mitchell, W. C. (1999). Political science and public choice: 1950–70. … → https://doi.org/10.1023/a:1018348112394
+- [425] Moya, A. (2018). Violence, psychological trauma, and risk attitudes: E… → https://doi.org/10.1016/j.jdeveco.2017.11.001
+- [426] Muller, E. N., y Opp, K.-D. (1986). Rational choice and rebellious col… → https://doi.org/10.2307/1958269
+- [428] Mueller, D. C. (1976). Public choice: A survey. Journal of Economic Li… → https://doi.org/10.4337/9781781959459.00034
+- [430] Münkler, H. (2005). The new wars. Polity Press.… → https://doi.org/10.4135/9781529714333.n81
+- [431] Murshed, S. M., & Tadjoeddin, M. Z. (2009). Revisiting the greed and g… → https://doi.org/10.1002/jid.1478
+- [432] Mwanasali, M. (2000). The view from below. In M. Berdal & D. M. Malone… → https://doi.org/10.1515/9781685850012-008
+- [435] Niskanen, W. A. (1971). Bureaucracy and representative government. Ald… → https://doi.org/10.4324/9781315081878
+- [436] Oberschall, A. (1994). Rational choice in collective protests. Rationa… → https://doi.org/10.1177/1043463194006001006
+- [437] Olson, M. (1971). The logic of collective action: Public goods and the… → https://doi.org/10.4159/9780674041660
+- [438] Olson, M. (1982). The rise and decline of nations: Economic growth, st… → https://doi.org/10.12987/9780300157673
+- [439] Olson, M., & Zeckhauser, R. (1966). An economic theory of alliances. T… → https://doi.org/10.2307/1927082
+- [450] Panhans, M. T., & Singleton, J. D. (2017). The empirical economist’s t… → https://doi.org/10.1215/00182702-4166299
+- [466] Posner, R. A. (1975). The social costs of monopoly and regulation. Jou… → https://doi.org/10.1086/260357
+- [471] Raleigh, C., Linke, A., Hegre, H., & Karlsen, J. (2010). Introducing A… → https://doi.org/10.1177/0022343310378914
+- [473] Ratsimbaharison, A. M. (2011). Greed and civil war in post-Cold War Af… → https://doi.org/10.1080/19392206.2011.629552
+- [475] Regan, P. M., & Norton, D. (2005). Greed, grievance, and mobilization … → https://doi.org/10.1177/0022002704273441
+- [476] Reinhart, C. M., & Rogoff, K. S. (2009). The aftermath of financial cr… → https://doi.org/10.1257/aer.99.2.466
+- [478] Reno, W. (1998). Warlord politics and African states. Lynne Rieer.… → https://doi.org/10.1515/9781685853822
+- [480] Restrepo-Plaza, L., & Fatas, E. (2022). When ingroup favoritism is not… → https://doi.org/10.1016/j.jebo.2021.12.025
+- [483] Rheinberger, H.-J. (2010). On historicizing epistemology: An essay. St… → https://doi.org/10.1515/9780804774208
+- [484] Richards, J. (2014). Forced, coerced and voluntary recruitment into re… → https://doi.org/10.1017/s0022278x14000044
+- [487] Rigterink, A. S. (2020). Diamonds, rebels’ and farmers’ best friend: I… → https://doi.org/10.1177/0022002719849623
+- [488] Riker, W. H., & Ordeshook, P. C. (1968). A theory of the calculus of v… → https://doi.org/10.2307/1953324
+- [491] Rodríguez, C., & Villa, E. (2012). Kidnap risks and migration: Evidenc… → https://doi.org/10.1007/s00148-011-0358-8
+- [493] Roemer, J. E. (1982). A general theory of exploitation and class. Harv… → https://doi.org/10.4159/harvard.9780674435865
+- [494] Roemer, J. E. (1985). Rationalizing revolutionary ideology. Econometri… → https://doi.org/10.2307/1911726
+- [495] Roemer, J. E. (1998). Equality of opportunity. Harvard University Pres… → https://doi.org/10.4159/9780674042872
+- [497] Romer, T. (1988). Nobel laureate: On James Buchanan’s contributions to… → https://doi.org/10.1257/jep.2.4.165
+- [498] Ross, M. L. (2004). What do we know about natural resources and civil … → https://doi.org/10.1177/0022343304043773
+- [502] Rotberg, R. I. (2002). Failed states in a world of terror. Foreign Aff… → https://doi.org/10.2307/20033245
+- [504] Rowley, C. K., & Houser, D. (2012). The life and times of Gordon Tullo… → https://doi.org/10.1007/s11127-011-9899-3
+- [505] Rubin, M. A. (2020). Rebel territorial control and civilian collective… → https://doi.org/10.1177/0022002719863844
+- [510] Sambanis, N. (2004a). Using case studies to expand economic models of … → https://doi.org/10.1017/s1537592704040149
+- [511] Sambanis, N. (2004b). What is civil war? Conceptual and empirical comp… → https://doi.org/10.1177/0022002704269355
+- [513] Sambanis, N., & Schulhofer-Wohl, J. (2019). Sovereignty rupture as a c… → https://doi.org/10.1177/0022002719842657
+- [515] Sánchez de la Sierra, R. (2020). On the origins of the state: Stationa… → https://doi.org/10.1086/703989
+- [520] Sauvy, A. (1952, 14 de agosto). Trois mondes, une planète. L’Observate… → https://doi.org/10.3406/xxs.1986.1516
+- [522] Schleussner, C.-F., Donges, J. F., Donner, R. V., & Schellnhuber, H. J… → https://doi.org/10.1073/pnas.1601611113
+- [524] Scott, J. C. (1976). The moral economy of the peasant: Rebellion and s… → https://doi.org/10.12987/9780300185553
+- [527] Shaver, A., Carter, D. B., & Shawa, T. W. (2019). Terrain ruggedness a… → https://doi.org/10.1177/0738894216659843
+- [528] Shesterinina, A. (2016). Collective threat framing and mobilization in… → https://doi.org/10.1017/s0003055416000277
+- [530] Silva, A. S., & Mace, R. (2014). Cooperation and conflict: Field exper… → https://doi.org/10.1098/rspb.2014.1435
+- [531] Silver, M. (1974). Political revolution and repression: An economic ap… → https://doi.org/10.1007/bf01718997
+- [532] Silver, M. (1995). Economic structures of antiquity. Greenwood Press.… → https://doi.org/10.5040/9798400643606
+- [533] Silwal, S. B., Anderton, C. H., Brauer, J., Coyne, C. J., & Dunne, J. … → https://doi.org/10.1017/9781108923033
+- [537] Skaperdas, S. (1996). Contest success functions. Economic Theory, 7(2)… → https://doi.org/10.1007/bf01213906
+- [538] Skocpol, T. (1979). States and social revolutions: A comparative analy… → https://doi.org/10.1017/cbo9780511815805
+- [545] Stapleford, T. A. (2017). Historical epistemology and the history of e… → https://doi.org/10.1108/s0743-41542017000035a007
+- [546] Starr, M. A. (2006). Growth and conflict in the developing world: Neo-… → https://doi.org/10.1080/00346760600721130
+- [547] Steele, A. (2017). Democracy and displacement in Colombia’s civil war.… → https://doi.org/10.7591/cornell/9781501713736.001.0001
+- [548] Stewart, F. (1993). War and underdevelopment: Can economic analysis he… → https://doi.org/10.1002/jid.3380050403
+- [549] Stewart, F. (Ed.). (2008). Horizontal inequalities and conflict. Palgr… → https://doi.org/10.1057/9780230582729_1
+- [550] Stewart, F., Huang, C., & Wang, M. (2001). Internal wars in developing… → https://doi.org/10.1093/acprof:oso/9780199241866.003.0004
+- [552] Subedi, D. B. (2018). Why people choose to become a combatant. In Beco… → https://doi.org/10.1057/978-1-137-58672-8_2
+- [553] Summers, R., & Heston, A. (1991). The Penn World Table (Mark 5): An ex… → https://doi.org/10.2307/2937941
+- [554] Sutton, C. J., & Battaglia, M. A. (2021). Terrain and war: Measuring t… → https://doi.org/10.1177/0738894219879770
+- [557] Tajfel, H., & Turner, J. C. (1979). An integrative theory of intergrou… → https://doi.org/10.1093/oso/9780199269464.003.0005
+- [560] Tazdaït, T., & Nessah, R. (2008). Les théories du choix révolutionnair… → https://doi.org/10.3917/dec.tazda.2008.01
+- [562] Tideman, N., & Tullock, G. (1976). A new and superior process for maki… → https://doi.org/10.1086/260505
+- [564] Tilly, C. (1978). From mobilization to revolution. Addison-Wesley.… → https://doi.org/10.4324/9781315205021-5
+- [567] Tollefsen, A. F., Strand, H., & Buhaug, H. (2012). PRIO-GRID: A unifie… → https://doi.org/10.1177/0022343311431287
+- [575] Tullock, G. (1956). Paper money: A cycle in Cathay. Economic History R… → https://doi.org/10.2307/2591131
+- [576] Tullock, G. (1959). Problems of majority voting. Journal of Political … → https://doi.org/10.1086/258244
+- [579] Tullock, G. (1967b). The welfare costs of tariffs, monopolies, and the… → https://doi.org/10.1111/j.1465-7295.1967.tb01923.x
+- [580] Tullock, G. (1971). The paradox of revolution. Public Choice, 11, 89–9… → https://doi.org/10.1007/bf01726214
+- [581] Tullock, G. (1971a). Editor’s note. Public Choice, 11.… → https://doi.org/10.1007/bf00210357
+- [585] Tullock, G. (1979). The economics of revolution. En H. J. Johnson, J. … → https://doi.org/10.1007/978-94-009-9894-0_5
+- [586] Tullock, G. (1980). Efficient rent seeking. In J. M. Buchanan, R. D. T… → https://doi.org/10.1007/978-1-4757-5055-3_2
+- [587] Tullock, G. (1981). Why so much stability? Public Choice, 37(2), 189–2… → https://doi.org/10.1007/bf00138239
+- [590] Tullock, G. (2007). Open secrets of American foreign policy. World Sci… → https://doi.org/10.1142/9789812771698
+- [591] Tullock, G. (2009). American foreign affairs: A compact history. World… → https://doi.org/10.1142/9789812835086
+- [598] Uribe Alarcón, M. V. (2004). Antropología de la inhumanidad: Un ensayo… → https://doi.org/10.15425/2017.193
+- [600] Vahabi, M. (2009). A critical review of strategic conflict theory and … → https://doi.org/10.3917/redp.196.0817
+- [601] Vahabi, M. (2010). Integrating social conflict into economic theory. C… → https://doi.org/10.1093/cje/bep043
+- [603] Vahabi, M. (2018). The resource curse literature as seen through the a… → https://doi.org/10.1007/s11127-018-0533-5
+- [604] Vahabi, M., Batifoulier, P., & Da Silva, N. (2020a). The political eco… → https://doi.org/10.3917/redp.306.0013
+- [606] Valentino, B. (2014). Why we kill: The political science of political … → https://doi.org/10.1146/annurev-polisci-082112-141937
+- [609] van Leeuwen, M., & van der Haar, G. (2016). Theorizing the land–violen… → https://doi.org/10.1016/j.worlddev.2015.10.011
+- [615] Verwimp, P. (2005). An economic profile of peasant perpetrators of gen… → https://doi.org/10.1016/j.jdeveco.2004.04.005
+- [616] Verwimp, P. (2013). Peasants in power. Springer.… → https://doi.org/10.1007/978-94-007-6434-7
+- [617] Verwimp, P., Justino, P., & Brück, T. (2009). The analysis of conflict… → https://doi.org/10.1177/0022343309102654
+- [619] Vesco, P., Dasgupta, S., De Cian, E., & Carraro, C. (2020). Natural re… → https://doi.org/10.1016/j.ecolecon.2020.106633
+- [620] Viceisza, A. C. G. (2016). Creating a lab in the field: Economics expe… → https://doi.org/10.1111/joes.12118
+- [623] Vinci, A. (2006). Greed-grievance reconsidered: The role of power and … → https://doi.org/10.1080/13698240600886032
+- [624] von Neumann, J., & Morgenstern, O. (1944). Theory of games and economi… → https://doi.org/10.1515/9781400829460
+- [625] Voors, M. J., Nillesen, E. E. M., Verwimp, P., Bulte, E. H., Lensink, … → https://doi.org/10.1257/aer.102.2.941
+- [628] Wagner, R. E. (2015). Gordon Tullock: A conspectus on his life’s work.… → https://doi.org/10.2139/ssrn.2552306
+- [629] Wagner, R. E. (2018). Gordon Tullock’s scholarly legacy: Extracting it… → https://doi.org/10.2139/ssrn.3071315
+- [635] Wicksell, K. (1967). A new principle of just taxation. En R. A. Musgra… → https://doi.org/10.1007/978-1-349-23426-4_6
+- [636] Wicksell, K. (1978). The World War: An economist's view. Scandinavian … → https://doi.org/10.2307/3439889
+- [638] Witte, A. D. (1980). Estimating the economic model of crime with indiv… → https://doi.org/10.2307/1884604
+- [641] Wood, E. J. (2003). Insurgent collective action and civil war in El Sa… → https://doi.org/10.1017/cbo9780511808685
