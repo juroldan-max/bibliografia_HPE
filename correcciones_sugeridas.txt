@@ -31,10 +31,10 @@ RESUMEN
 - Giap, V. N.  [222]: nombre vietnamita: "Võ" es el apellido (Võ Nguyên Giáp); en APA debe ir "Võ, N. G."; no se modifica
 - Granada, C.  [241]: no verificado
 - Rojas, L.  [241]: no verificado
-- Grosch, J.  [245]: la autora es Kerstin Grosch: la inicial "J." es errónea
+- Grosch, J.  [245]: la autora es Kerstin Grosch: la inicial "J." es errónea  -> doi corresponde a otro título. Kerstin
 - Hutner, S.  [291]: no verificado
-- Muehlmann, R. G.  [310]: catálogos solo dan iniciales
-- Myers, J.  [433]: la autora es Emily Myers: la inicial "J." es errónea
+- [check]Muehlmann, R. G.  [310]: catálogos solo dan iniciales  -> Robert
+- [check]Myers, J.  [433]: la autora es Emily Myers: la inicial "J." es errónea
 - Parra, C. E.  [453]: no verificado
 - Altamar Consuegra, I. M.  [461]: no verificado
 - Lahuerta Percipiano, Y.  [461]: no verificado
