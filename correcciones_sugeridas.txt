@@ -20,19 +20,16 @@ RESUMEN
 
 1. AUTORES CUYO PRIMER NOMBRE NO SE PUDO VERIFICAR (se conserva la inicial original)
 ------------------------------------------------------------------------------
-- Amegashie, J. A.  [9]: publica como "J. Atsu Amegashie"; no se verificó el primer nombre (J.)
-- Bennett, D. S.  [53]: publica como "D. Scott Bennett"; primer nombre (D.) no verificado
-- Blomberg, S. B.  [72]: publica como "S. Brock Blomberg"; primer nombre (S.) no verificado
-- Castro, M. F.  [118]: no verificado
-- Arabia, J.  [118]: no verificado
-- Celis, A. E.  [118]: no verificado
-- Elliott, V. L.  [137]: publica como "V. L. Elliott"; no verificado
-- Navas, V.  [188]: no verificado
-- Giap, V. N.  [222]: nombre vietnamita: "Võ" es el apellido (Võ Nguyên Giáp); en APA debe ir "Võ, N. G."; no se modifica
-- Granada, C.  [241]: no verificado
-- Rojas, L.  [241]: no verificado
-- Grosch, J.  [245]: la autora es Kerstin Grosch: la inicial "J." es errónea  -> doi corresponde a otro título. Kerstin
-- Hutner, S.  [291]: no verificado
+- [check]Amegashie, J. A.  [9]: publica como "J. Atsu Amegashie"; no se verificó el primer nombre (J.)
+- [Se decide poner 2 apellidos]Bennett, D. S.  [53]: publica como "D. Scott Bennett"; primer nombre (D.) no verificado
+- [check]Blomberg, S. B.  [72]: publica como "S. Brock Blomberg"; primer nombre (S.) no verificado 
+-[check] Castro, M. F.  [118]: no verificado- Arabia, J.  [118]: no verificado Celis, A. E.  [118]: no verificado
+- [check]Elliott, V. L.  [137]: publica como "V. L. Elliott"; no verificado
+- [check]Navas, V.  [188]: no verificado
+- [check. puse nombre]Giap, V. N.  [222]: nombre vietnamita: "Võ" es el apellido (Võ Nguyên Giáp); en APA debe ir "Võ, N. G."; no se modifica
+- [check]Granada, C.  [241]: no verificado, Rojas, L.  [241]: no verificado
+- [check]Grosch, J.  [245]: la autora es Kerstin Grosch: la inicial "J." es errónea  -> doi corresponde a otro título. Kerstin
+- [check]Hutner, S.  [291]: no verificado
 - [check]Muehlmann, R. G.  [310]: catálogos solo dan iniciales  -> Robert
 - [check]Myers, J.  [433]: la autora es Emily Myers: la inicial "J." es errónea
 - Parra, C. E.  [453]: no verificado
